@@ -1,11 +1,9 @@
 ## Pre-configuration proxy-/webservers
-* [[Sophos UTM|pre-configure-sophos-utm]]
+* [[Sophos UTM|configure-sophos-utm]]
 
 ## Troubleshooting 
-
 #### Lexicon
-pip install pyparsing` fails when setup Lexicon:
-
+`pip install pyparsing` fails when setup Lexicon:
 <pre-formatted>
 
     $ sudo apt-get purge python-pip \
