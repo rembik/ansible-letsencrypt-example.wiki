@@ -62,7 +62,7 @@ It should contain something similar to this for every domain certificate which o
 
 </pre-formatted>
 
-Finish the domains `ref` and `ref_ca` configuration of Sophos UTMs inventory file.
+Finish the domains `ref` and `ref_ca` configuration for Sophos UTMs Ansible inventory file.
 
 **`Deploy Process`**
 
