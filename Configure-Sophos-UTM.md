@@ -1,6 +1,6 @@
-**Pre-Setup**
+**`Pre-Setup`**
 
-#### Generate and import private key pair
+#### 1. Generate and import private key pair
 Generate private key pair on Ansible Control Machine:
 <pre-formatted>
 
@@ -15,19 +15,19 @@ Generate private key pair on Ansible Control Machine:
 </pre-formatted>
 Add public key to the Sophos UTM list of authorized SSH keys on Sophos UTM - Webinterface.
 
-#### Import Lets's Encrypt CA certificate
+#### 2. Import Lets's Encrypt CA certificate
 Download the active intermediate certificate from [Let’s Encrypt Authority X3 (IdenTrust cross-signed)](https://letsencrypt.org/certs/lets-encrypt-x3-cross-signed.pem) and import it to the Sophos UTM list of trusted certificate authorities.
 
-**Setup Process**
+**`Setup Process`**
 <pre-formatted>
 
     $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
 
 </pre-formatted>
 
-**Post-Setup**
+**`Post-Setup`**
 
-#### Get Certificate References
+#### 3. Get Certificate References
 <pre-formatted>
 
     $ /usr/local/bin/confd-client.plx get_objects ca host_key_cert
@@ -36,7 +36,7 @@ Download the active intermediate certificate from [Let’s Encrypt Authority X3 
 
 </pre-formatted>
 
-**Deploy Process**
+**`Deploy Process`**
 <pre-formatted>
 
     $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t deploy
