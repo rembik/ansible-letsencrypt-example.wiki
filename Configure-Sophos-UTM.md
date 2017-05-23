@@ -61,9 +61,11 @@ It should contain something similar to this for every domain certificate which o
                         'certificate' => 'Certificate:
 
 </pre-formatted>
+
 Finish the domains `ref` and `ref_ca` configuration of Sophos UTMs inventory file.
 
 **`Deploy Process`**
+
 <pre-formatted>
 
     $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t deploy
