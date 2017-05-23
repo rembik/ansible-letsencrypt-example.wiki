@@ -39,7 +39,9 @@ Logon Sophos UTM with root privileges to list all host and CA certificates:
     $ /usr/local/bin/confd-client.plx get_objects ca verification_ca
 
 </pre-formatted>
+
 It should look similar to this which offers us the `ref` =REF_CaHosDomaintLet and `ref_ca` =REF_CaVerLetsEncryAutho of the domain 'domain.tld':
+
 <pre-formatted>
 
                         'meta' => 'REF_CaMetCdeStsacLdres',
