@@ -3,6 +3,7 @@
 * [[Sophos UTM|configure-sophos-utm]]
 
 ## Troubleshooting 
+### Setup
 #### Lexicon
 `pip install pyparsing` fails when setup Lexicon:
 <pre-formatted>
@@ -22,6 +23,7 @@ Manually replay initial script on Ansible management server:
 
 </pre-formatted>
 
+### Deployment
 #### Windows
 [Restricted PowerShell Execution Policies](http://go.microsoft.com/fwlink/?LinkID=135170) when executing PowerShell 
 update-certificate scripts on Windows servers:
