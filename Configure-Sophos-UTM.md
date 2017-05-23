@@ -28,11 +28,11 @@ Download the active intermediate certificate from [Let’s Encrypt Authority X3 
 **`Post-Setup`**
 and get there needed references ref and ref_ca.  
 
-#### 4. Import signed certificates
+#### 3. Import signed certificates
 Now initial import the certificates which should be deployed to Sophos UTM on the Webinterface.
 
-#### 3. Get Certificate References
-Logon Sophos UTM with root privileges and 
+#### 4. Get Certificate References
+Logon Sophos UTM with root privileges to list all host and CA certificates:
 <pre-formatted>
 
     $ /usr/local/bin/confd-client.plx get_objects ca host_key_cert
@@ -61,6 +61,7 @@ It should look similar to this which offers us the `ref`=REF_CaHosDomaintLet and
 
 </pre-formatted>
 Finish the domains `ref` and `ref_ca` configuration of Sophos UTMs inventory file.
+
 **`Deploy Process`**
 <pre-formatted>
 
