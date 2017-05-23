@@ -4,13 +4,9 @@
 Generate private key pair on Ansible Control Machine:
 <pre-formatted>
 
-    $ mkdir /opt/letsencrypt/provision/.ssh
-    $ chmod 0700 /opt/letsencrypt/provision/.ssh
     $ ssh-keygen -t rsa -b 4096
     Generating public/private rsa key pair.
-    Enter file in which to save the key (/root/.ssh/id_rsa): /opt/letsencrypt/provision/.ssh/utm.domain.tld
-    Enter passphrase (empty for no passphrase):
-    Enter same passphrase again:
+    Enter file in which to save the key (/root/.ssh/id_rsa): /root/.ssh/utm.domain.tld
 
 </pre-formatted>
 Add public key to the Sophos UTM list of authorized SSH keys on Sophos UTM - Webinterface.
