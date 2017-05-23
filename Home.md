@@ -7,12 +7,15 @@
 pip install pyparsing` fails when setup Lexicon:
 
 <pre-formatted>
+
     $ sudo apt-get purge python-pip \
     curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py" \
     python get-pip.py \
     rm get-pip.py \
     sudo apt-get install python-pip
+
 </pre-formatted>
+
 manually replay initial script on Ansible management server:
 <pre-formatted>
     $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
