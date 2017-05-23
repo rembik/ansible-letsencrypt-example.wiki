@@ -40,7 +40,7 @@ Logon Sophos UTM with root privileges to list all host and CA certificates:
 
 </pre-formatted>
 
-It should look similar to this which offers us the `ref` =REF_CaHosDomaintLet and `ref_ca` =REF_CaVerLetsEncryAutho of the domain 'domain.tld':
+It should contain something similar to this for every domain certificate which offers us the `ref`=REF_CaHosDomaintLet and `ref_ca`=REF_CaVerLetsEncryAutho of the domain 'domain.tld':
 
 <pre-formatted>
 
