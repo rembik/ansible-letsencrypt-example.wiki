@@ -3,8 +3,8 @@ https://letsencrypt.org/certs/lets-encrypt-x3-cross-signed.pem
 
 <pre-formatted>
 
-    /usr/local/bin/confd-client.plx get_objects ca host_key_cert
+    $ /usr/local/bin/confd-client.plx get_objects ca host_key_cert
 
-    /usr/local/bin/confd-client.plx get_objects ca verification_ca
+    $ /usr/local/bin/confd-client.plx get_objects ca verification_ca
 
-</preformatted
+</pre-formatted>
