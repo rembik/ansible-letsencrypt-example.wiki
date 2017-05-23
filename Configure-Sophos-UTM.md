@@ -18,14 +18,14 @@ Add public key to the Sophos UTM list of authorized SSH keys on Sophos UTM - Web
 #### 2. Import Lets's Encrypt CA certificate
 Download the active intermediate certificate from [Let’s Encrypt Authority X3 (IdenTrust cross-signed)](https://letsencrypt.org/certs/lets-encrypt-x3-cross-signed.pem) and import it to the Sophos UTM list of trusted certificate authorities.
 
-**`Setup Process`**
+**`Setup/Certificate Process`**
 <pre-formatted>
 
     $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
 
 </pre-formatted>
 
-**`Post-Setup`** 
+**`Post-Certificate`** 
 
 #### 3. Import signed certificates
 Now initial import the certificates which should be deployed to Sophos UTM on the Webinterface.
