@@ -6,6 +6,7 @@
 ### Setup
 #### Lexicon
 * `pip install pyparsing` fails when setup Lexicon:
+
 <pre-formatted>
 
     $ sudo apt-get purge python-pip
