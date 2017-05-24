@@ -16,7 +16,7 @@
 
 </pre-formatted>
 
-Manually replay initial script on Ansible management server:
+Manually replay initial script on Ansible Control Machine:
 <pre-formatted>
 
     $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
@@ -32,7 +32,7 @@ update-certificate scripts on Windows servers:
     PS C:\> Set-ExecutionPolicy RemoteSigned -force
 
 </pre-formatted>
-Manually replay initial script on Ansible management server:
+Manually replay initial script on Ansible Control Machine:
 <pre-formatted>
 
     $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t deploy
