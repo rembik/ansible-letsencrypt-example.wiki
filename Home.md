@@ -18,6 +18,7 @@
 
 **`Post-Troubleshooting`**
 Manually replay initial script on Ansible Control Machine:
+
 <pre-formatted>
 
     $ sudo ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
@@ -45,6 +46,7 @@ update-certificate scripts on Windows servers:
 
 **`Post-Troubleshooting`**
 Manually replay initial script on Ansible Control Machine:
+
 <pre-formatted>
 
     $ sudo ansible-playbook letsencrypt.yml --vault-password-file .vault -t deploy
