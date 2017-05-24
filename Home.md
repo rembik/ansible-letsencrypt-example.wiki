@@ -5,7 +5,7 @@
 ## Troubleshooting 
 ### Setup
 #### Lexicon
-* `pip install pyparsing` fails when setup Lexicon:
+* `pip install` fails when install/update dependent python libraries for Lexicon:
 
 <pre-formatted>
 
