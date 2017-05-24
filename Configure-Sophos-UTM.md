@@ -6,7 +6,7 @@ Generate private key pair on Ansible Control Machine:
 
     $ ssh-keygen -t rsa -b 4096
     Generating public/private rsa key pair.
-    Enter file in which to save the key (/root/.ssh/id_rsa): /root/.ssh/utm.domain.tld
+    Enter file in which to save the key (/root/.ssh/id_rsa): /root/.ssh/utm.example.com
 
 </pre-formatted>
 Add public key to the Sophos UTM list of authorized SSH keys on Sophos UTM - Webinterface.
