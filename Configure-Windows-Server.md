@@ -22,7 +22,7 @@ update-certificate scripts on Windows servers:
 **`Setup/Certificate Process`**
 <pre-formatted>
 
-    $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
+    $ sudo ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
 
 </pre-formatted>
 
@@ -30,6 +30,6 @@ update-certificate scripts on Windows servers:
 
 <pre-formatted>
 
-    $ ansible-playbook letsencrypt.yml --vault-password-file .vault -t deploy
+    $ sudo ansible-playbook letsencrypt.yml --vault-password-file .vault -t deploy
 
 </pre-formatted>
