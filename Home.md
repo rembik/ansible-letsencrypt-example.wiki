@@ -6,7 +6,6 @@
 ### Setup
 #### Lexicon
 * `pip install pyparsing` fails when setup Lexicon:
-
 <pre-formatted>
 
     $ sudo apt-get purge python-pip
@@ -17,7 +16,7 @@
 
 </pre-formatted>
 
-**`Post-Troubleshooting`**
+####`Post-Troubleshooting`
 Manually replay initial script on Ansible Control Machine:
 
 <pre-formatted>
@@ -45,7 +44,7 @@ update-certificate scripts on Windows servers:
 
 </pre-formatted>
 
-**`Post-Troubleshooting`**
+####`Post-Troubleshooting`
 Manually replay initial script on Ansible Control Machine:
 
 <pre-formatted>
