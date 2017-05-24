@@ -32,6 +32,7 @@ update-certificate scripts on Windows servers:
     PS C:\> Set-ExecutionPolicy RemoteSigned -force
 
 </pre-formatted>
+
 Manually replay initial script on Ansible Control Machine:
 <pre-formatted>
 
