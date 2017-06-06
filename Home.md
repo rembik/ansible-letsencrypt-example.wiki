@@ -1,7 +1,7 @@
 ## Pre-configuration
 ### proxy-/webservers
 * [[Sophos UTM|configure-sophos-utm]]
-* [[Windows Server|configure-windows-server]]
+* [[Windows Servers|configure-windows-server]]
 * [[Spiceworks Network Monitor|configure-spiceworks-monitor]]
 
 ## Troubleshooting 
