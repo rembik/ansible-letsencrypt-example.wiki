@@ -2,6 +2,7 @@
 ### proxy-/webservers
 * [[Sophos UTM|configure-sophos-utm]]
 * [[Windows Server|configure-windows-server]]
+* [[Spiceworks Network Monitor|configure-spiceworks-monitor]]
 
 ## Troubleshooting 
 ### Setup
@@ -23,7 +24,17 @@ Manually replay initial script on Ansible Control Machine:
 
 <pre-formatted>
 
-    $ sudo ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup,certificate
+    $ sudo ansible-playbook letsencrypt.yml --vault-password-file .vault -t setup
+
+</pre-formatted>
+
+### Certificate
+#### `Post-Troubleshooting`
+Manually replay initial script on Ansible Control Machine:
+
+<pre-formatted>
+
+    $ sudo ansible-playbook letsencrypt.yml --vault-password-file .vault -t certificate
 
 </pre-formatted>
 
